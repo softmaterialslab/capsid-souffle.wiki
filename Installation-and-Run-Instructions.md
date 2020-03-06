@@ -14,7 +14,7 @@ Currently, the code is only configured to run on Linux or Linux subsystems. If y
 ## Cluster (Tested on Bigred II, Bigred 3, Karst)
 * First, git clone the project: `git clone https://github.com/softmaterialslab/capsid-souffle.git`
 * Then, load the required modules: boost, gsl and gnu computing environment
-..* These modules are installed for you in `src/Makefile`, currently configured for BigRed3 supercomputer: `module swap PrgEnv-intel/6.0.5 PrgEnv-gnu && module load boost/gnu && module load gsl`
+⋅⋅* These modules are installed for you in `src/Makefile`, currently configured for BigRed3 supercomputer: `module swap PrgEnv-intel/6.0.5 PrgEnv-gnu && module load boost/gnu && module load gsl`
 * Next, go to the root directory: `cd capsid-souffle`
 * Then, install the project: `make cluster-install`
 * Submit an individual job: `make cluster-submit`
@@ -49,11 +49,22 @@ Input parameters are taken by boost. Below are the adjustable parameters and the
 | verbose                  | -v | 
 | help                     | -h | 
 
-###Premade input files
+### Input files
 * 41part_c -- this is a rhombic dodecahedron subunit (41part has no charge, 41part_cu has a uniform charge pattern)
 * 43part_* -- these files are test files for dimeric T=1 and T3/T4 HBV systems
 * 51part_c -- this is an HBV-like subunit that assembles hexamer sheets
 * trimer_MVM -- this is an MVM subunit
 * xyz_T4 -- this is a cluster file for HBV T3 assembly
+
+### Output files
+* model.parameters.out -- contains summary of input parameters in reduced and SI units
+* energy.out -- contains itemized energies of potenials within the system
+* ovito.lammpstrj -- movie trajectory file in lammps format. Can be viewed with [ovito ](https://www.ovito.org/)
+* analysis.ms -- contains weighted mass spectrum at equilibrium, each column is one cluster-size
+* analysis.gr, info.gr -- unnormalized g(r) for center-of-mass of subunits, system information for normalization
+* input.GEN.out -- initial lattice of subunits (for debugging)
+* list_initial_velocities.out -- initial velocities (for debugging)
+* restart_X.out -- positions and velocities saved at timestep X, code automatically starts from latest restart file if it is in `bin/outfiles` at simulation start
+* analysis.rdat -- contains R-value for simulation and standard deviation of the total energy
 
 
