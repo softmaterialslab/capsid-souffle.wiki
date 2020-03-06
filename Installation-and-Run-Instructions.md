@@ -14,7 +14,7 @@ Currently, the code is only configured to run on Linux or Linux subsystems. If y
 ## Cluster (Tested on Bigred II, Bigred 3, Karst)
 * First, git clone the project: `git clone https://github.com/softmaterialslab/capsid-souffle.git`
 * Then, load the required modules: boost, gsl and gnu computing environment
-    * These modules are installed for you in `src/Makefile`, currently configured for BigRed3 supercomputer: `module swap PrgEnv-intel/6.0.5 PrgEnv-gnu && module load boost/gnu && module load gsl`
+..* These modules are installed for you in `src/Makefile`, currently configured for BigRed3 supercomputer: `module swap PrgEnv-intel/6.0.5 PrgEnv-gnu && module load boost/gnu && module load gsl`
 * Next, go to the root directory: `cd capsid-souffle`
 * Then, install the project: `make cluster-install`
 * Submit an individual job: `make cluster-submit`
@@ -27,7 +27,7 @@ Currently, the code is only configured to run on Linux or Linux subsystems. If y
 ## Input parameters
 Input parameters are taken by boost. Below are the adjustable parameters and their default values
 | Option        | Flag          | Default  | Notes |
-| ------------- |:-------------:| :-----:| ------:|
+| ------------- |:-------------:| :-----:| :------|
 | engine selection         | -D | m        | molecular dynamics - select 'b' for overdamped langevin|
 | filename                 | -f | 41part_c |
 | capsomere conc. (microM) | -C | 200.0    |
@@ -45,7 +45,15 @@ Input parameters are taken by boost. Below are the adjustable parameters and the
 | Restart file bool        | -R | true     | set to 'false' to bypass all restart files |
 | neighborlist build frequency      | -B | 20  |
 | neighborlist cut-off     | -L | 10.0     |
+| cluster bool             | -X | false    | set to 'true' to initialize from preformed clusters |
 | verbose                  | -v | 
 | help                     | -h | 
+
+###Premade input files
+* 41part_c -- this is a rhombic dodecahedron subunit (41part has no charge, 41part_cu has a uniform charge pattern)
+* 43part_* -- these files are test files for dimeric T=1 and T3/T4 HBV systems
+* 51part_c -- this is an HBV-like subunit that assembles hexamer sheets
+* trimer_MVM -- this is an MVM subunit
+* xyz_T4 -- this is a cluster file for HBV T3 assembly
 
 
