@@ -30,3 +30,29 @@ index        x                 y                z                    type   char
 2	2.80615512	6.80456453846336	0			2	0		1	1
 ...
 ```
+
+## Edges
+Input the bead indexes the edges are between, edge length and edge type. Edge type refers to whether or not an edge is a bending edge. Bending edges are between two faces that have parallel normal angles and have type 1. Non-bending edges have type 0.
+
+```
+# Number of Edges = 119
+
+index	bead_1	bead_2	type	length
+0	0	1	0	1.122462048
+1	0	2	0	1.122462048
+2	1	2	1	1.122462048
+...
+```
+
+## Faces
+```
+# Number of Triangles = 76
+
+index	bead_1	bead_2	bead_3	type	normal
+0	0	1	2	0	1
+1	1	3	39	0	1
+2	2	39	4	0	1
+...
+```
+
+## LJ-pattern
