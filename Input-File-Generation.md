@@ -19,7 +19,6 @@ mass is the unit mass for the system in kg, usually taken as the mass for the sm
 sigma is the unit length for the system in m, usually taken as the diameter for the smallest bead
 
 ## Beads
-![](https://drive.google.com/drive/u/1/folders/11TiiR-t23p9dYXXQ_24ZvnodkxgQNmp7)
 Input the coordinates, type, charge, diameter and mass in reduced units for each bead. Types should be different for beads that have differing diameters or LJ-attraction properties.
 _Type 5 and 6 are reserved for beads with a diameter greater than 1. This is hard-coded currently and will be modified in the next code version._
 ```
@@ -46,6 +45,7 @@ index	bead_1	bead_2	type	length
 ```
 
 ## Faces
+Input the indexes of beads within a face, type (always 0) and normal. Counting beads clockwise has a normal of 1 and counterclockwise -1.
 ```
 # Number of Triangles = 76
 
@@ -57,3 +57,14 @@ index	bead_1	bead_2	bead_3	type	normal
 ```
 
 ## LJ-pattern
+Input the attractive pairs of bead types, epsilon, and sigma_hc (hard core sigma). Sigma_hc is 1 unless the attractive pairs are between beads of differing sizes. 
+If type A and B are attractive, you must list it twice, A-B and B-A as in the example below:
+```
+# Number of LJ Attractions = 4
+
+index bead_type1 bead_type2  epsilon sigmahc
+0	  1	     2	       2	1
+1	  2	     1	       2	1
+2	  3	     3	       2	1
+...
+```
