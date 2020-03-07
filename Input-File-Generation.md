@@ -19,6 +19,7 @@ mass is the unit mass for the system in kg, usually taken as the mass for the sm
 sigma is the unit length for the system in m, usually taken as the diameter for the smallest bead
 
 ## Beads
+![](https://drive.google.com/drive/u/1/folders/11TiiR-t23p9dYXXQ_24ZvnodkxgQNmp7)
 Input the coordinates, type, charge, diameter and mass in reduced units for each bead. Types should be different for beads that have differing diameters or LJ-attraction properties.
 _Type 5 and 6 are reserved for beads with a diameter greater than 1. This is hard-coded currently and will be modified in the next code version._
 ```
