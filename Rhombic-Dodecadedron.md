@@ -18,6 +18,8 @@ Beads                      |  Edges                    |   Faces
 
 ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png)
 
+<img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png" width="100">
+
 
 
 
