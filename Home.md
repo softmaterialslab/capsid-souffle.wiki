@@ -4,7 +4,7 @@ Virus capsids self-assemble spontaneously into capsids or less symmetric aggrega
 
 Temperature, elasticity, protein concentration, salt concentration and LJ-attraction (akin to protein hydrophobicity) are adjustable parameters. An equilibrium mass spectrum, system energies, and simulation snapshots are produced as outputs. You can look [here](https://github.com/softmaterialslab/capsid-souffle/wiki/Installation-and-Run-Instructions) for a full list of inputs and outputs. 
 
-There are two simple systems that have been studied so far; MVM and Rhombic Dodecahedron. Input files and solution conditions that yield assembly conditions are described on their documentation pages. Other systems such as dimeric T=1 and HBV T=3 are still under investigation. 
+There are two simple systems that have been studied so far; [MVM](https://github.com/softmaterialslab/capsid-souffle/wiki/Minute-Virus-of-Mice) and Rhombic Dodecahedron. Input files and solution conditions that yield assembly conditions are described on their documentation pages. Other systems such as dimeric T=1 and HBV T=3 are still under investigation. 
 
 ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/CGT1_many_capsids.png)
 
