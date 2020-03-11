@@ -8,9 +8,14 @@ Beads                      |  Edges
 ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/MVM_trimer_4layer.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/MVM_edges_1.png)
 
 ## Suggested solution conditions
-Default solution conditions with a protein concentration of 800 $\mu$M and timestep of 0.001 - 0.004 (smaller timestep for more rigid and more elastic). Simulations run for 10 - 50 million steps to reach equilibrium.
+Default solution conditions with a protein concentration of 800 '''LaTeX$\mu$''' M and timestep of 0.001 - 0.004 (smaller timestep for more rigid and more elastic). Simulations run for 10 - 50 million steps to reach equilibrium.
+
 Red - non-assembly
+
 Yellow - partial assembly
+
 Green - assemly-like
+
 Purple - disordered / kinetically trapped
+
 ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/MVM_bar3.png)
