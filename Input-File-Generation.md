@@ -34,7 +34,7 @@ index        x                 y                z                    type   char
 ## Edges
 Input the bead indexes the edges are between, edge length and edge type. Edge type refers to whether or not an edge is a bending edge. Bending edges are between two faces that have parallel normal angles and have type 1. Non-bending edges have type 0.
 
-<img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/Screenshot%20from%202020-03-11%2014-15-15.png" width="200">
+<img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/Screenshot%20from%202020-03-11%2014-15-15.png" width="300">
 
 ```
 # Number of Edges = 119
