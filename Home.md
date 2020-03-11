@@ -2,7 +2,7 @@
 
 Virus capsids self-assemble spontaneously into capsids or less symmetric aggregates, often from a single subunit. This software simulates the assembly of virus capsomeres into capsids and other large aggregates. Premade input files of subunits are coarse-grained based on atomic-resolution data. You can also [make your own](https://github.com/softmaterialslab/capsid-souffle/wiki/Input-File-Generation) subunit file. 
 
-![](CGT1_many_capsids.png)
+![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/CGT1_many_capsids.png)
 
 Temperature, elasticity, protein concentration, salt concentration and LJ-attraction (akin to protein hydrophobicity) are adjustable parameters. An equilibrium mass spectrum, system energies, and simulation snapshots are produced as outputs. You can look [here](https://github.com/softmaterialslab/capsid-souffle/wiki/Installation-and-Run-Instructions) for a full list of inputs and outputs. 
 
