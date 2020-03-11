@@ -14,7 +14,7 @@ On pathway to simulating HBV virus, we modify the angles of the bonding faces to
 
 Beads                      |  Edges                    |   Faces                                   
 :-------------------------:|:-------------------------:|:-------------------------:
-![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/s6.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/edges.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/faces.png) 
+![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/CGT1_1.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/edges.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/faces.png) 
 
 Lennarnd-jones attraction pattern:
 
