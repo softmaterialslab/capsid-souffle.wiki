@@ -10,17 +10,18 @@ All-atom cartoon           |  Surface charge density
 HBV is a dimorphic virus which assembles into T=3 and T=4 (90 and 120-unit) icosahedral capsids from this single subunit.
 
 ### Rhombic Dodecahedron
-On pathway to simulating HBV virus, we modify the angles of the bonding faces to promote smaller capsid assembly. For this assembly we promote 12-unit rhombic dodecahedron assembly. We use the size and mass of HBV subunits coarse-grained to 41 beads with charge and lennard-jones patterning.
+On pathway to simulating HBV virus, we modify the angles of the bonding faces to promote smaller capsid assembly. We promote 12-unit rhombic dodecahedron assembly. We use the size and mass of HBV subunits coarse-grained to 41 beads with charge and lennard-jones patterning.
 
 Beads                      |  Edges                    |   Faces                                   
 :-------------------------:|:-------------------------:|:-------------------------:
 ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/s6.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/edges.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/faces.png) 
 
-![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png)
-
+Lennarnd-jones attraction pattern:
 <img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png" width="100">
 
 
-
-
 ## Expected Output
+Default solution parameters with attractive LJ well depth of 1.8 kB T. Simulations run for 15 million steps, or about 1 microsecond.
+
+Assembly diagram for these conditions:
+<img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/phase_diagram.png">
