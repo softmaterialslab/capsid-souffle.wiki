@@ -15,7 +15,7 @@ mass     = 1.05e-24
 sigma    = 1e-9
 ```
 ks_vdwr is the value of sigma^(1/6), this is taken as a constant in the code.
-mass is the unit mass for the system in kg, usually taken as the mass for the smallest bead
+mass is the unit mass for the system in kg, usually taken as the mass for the smallest bead.
 sigma is the unit length for the system in m, usually taken as the diameter for the smallest bead
 
 ## Beads
@@ -33,6 +33,8 @@ index        x                 y                z                    type   char
 
 ## Edges
 Input the bead indexes the edges are between, edge length and edge type. Edge type refers to whether or not an edge is a bending edge. Bending edges are between two faces that have parallel normal angles and have type 1. Non-bending edges have type 0.
+
+<img src="https://github.com/softmaterialslab/capsid-souffle/blob/master/images/Screenshot%20from%202020-03-11%2014-15-15.png" width="200">
 
 ```
 # Number of Edges = 119
