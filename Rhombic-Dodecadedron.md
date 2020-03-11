@@ -12,9 +12,11 @@ HBV is a dimorphic virus which assembles into T=3 and T=4 (90 and 120-unit) icos
 ### Rhombic Dodecahedron
 On pathway to simulating HBV virus, we modify the angles of the bonding faces to promote smaller capsid assembly. For this assembly we promote 12-unit rhombic dodecahedron assembly. We use the size and mass of HBV subunits coarse-grained to 41 beads with charge and lennard-jones patterning.
 
-Beads                      |  Edges                    |   Faces                   |     LJ-attraction                  
-:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
-![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/s6.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/edges.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/faces.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png)
+Beads                      |  Edges                    |   Faces                                   
+:-------------------------:|:-------------------------:|:-------------------------:
+![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/s6.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/edges.png)  |  ![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/faces.png) 
+
+![](https://github.com/softmaterialslab/capsid-souffle/blob/master/images/lj_pattern.png | width=100)
 
 
 
